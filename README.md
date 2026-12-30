@@ -19,4 +19,4 @@ Hai un'idea per migliorare NitroHub o hai trovato un bug?
 2. Fai un **Fork** del repository e invia una **Pull Request** se vuoi contribuire direttamente al codice.
 
 ## 📄 Licenza
-Questo progetto è distribuito sotto licenza **[Inserisci licenza, es: MIT License]**. Consulta il file `LICENSE` per maggiori dettagli.
+Questo progetto è distribuito sotto licenza **GNU General Public License v3.0 (GPLv3)**. Consulta il file `LICENSE` per maggiori dettagli.
