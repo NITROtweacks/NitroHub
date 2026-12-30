@@ -241,3 +241,14 @@ src/
 - Alcuni tweak hanno effetti importanti: disattivano stampa, Game Bar/Xbox, indicizzazione di Windows Search, IPv6, driver di Windows Update, componenti AI/Copilot, app preinstallate, Edge o OneDrive; il bypass TPM/Secure Boot riduce la sicurezza del sistema.
 - Diversi tweak richiedono un riavvio per essere completati; Windows Update può ripristinare alcune impostazioni nel tempo.
 - Progetto amatoriale, non affiliato a Microsoft. I nomi dei prodotti citati appartengono ai rispettivi proprietari.
+
+---
+
+## 🤝 Contribuire
+Hai un'idea per migliorare NitroHub o hai trovato un bug?
+1. Apri una **Issue** per segnalare problemi o proporre nuove funzioni.
+2. Fai un **Fork** del repository e invia una **Pull Request** se vuoi contribuire direttamente al codice.
+
+## 📄 Licenza
+Questo progetto è distribuito sotto licenza **GNU General Public License v3.0 (GPLv3)**. Consulta il file `LICENSE` per maggiori dettagli.
+
